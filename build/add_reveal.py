@@ -1,25 +1,49 @@
-import os, re
-SITE='site'
-pats=[('<article class="card"','<article class="card" data-rv'),
-      ('<a class="cat"','<a class="cat" data-rv'),
-      ('<div class="tile"','<div class="tile" data-rv'),
-      ('<div class="branch"','<div class="branch" data-rv'),
-      ('<a class="door"','<a class="door" data-rv'),
-      ('<div class="sec-head"','<div class="sec-head" data-rv'),
-      ('<div class="page-head"','<div class="page-head" data-rv'),
-      ('<div class="panel"','<div class="panel" data-rv'),
-      ('<div class="summary"','<div class="summary" data-rv'),
-      ('<div class="cartlist"','<div class="cartlist" data-rv'),
-      ('<div class="done-card"','<div class="done-card" data-rv'),
-      ('<div class="empty"','<div class="empty" data-rv'),
-      ('<div class="prose"','<div class="prose" data-rv')]
-n=0
-for dp,_,fs in os.walk(SITE):
-    for f in fs:
-        if not f.endswith('.html') or f.startswith('_'): continue
-        p=os.path.join(dp,f)
-        s=open(p,encoding='utf-8').read(); o=s
-        for a,b in pats: s=s.replace(a,b)
-        if s!=o:
-            open(p,'w',encoding='utf-8').write(s); n+=1
-print('pages touched',n)
+# -*- coding: utf-8 -*-
+"""Add the scroll-reveal attribute to the blocks that should fade in.
+
+Runs as the last step of build.py. It only adds data-rv where it is not already
+there, so running it twice cannot leave a duplicate attribute behind.
+"""
+import os
+import re
+
+SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/site'
+
+SELECTORS = [
+    'article class="card"',
+    'a class="cat"',
+    'div class="tile"',
+    'div class="branch"',
+    'a class="door"',
+    'div class="sec-head"',
+    'div class="page-head"',
+    'div class="panel"',
+    'div class="summary"',
+    'div class="cartlist"',
+    'div class="done-card"',
+    'div class="empty"',
+    'div class="prose"'
+]
+
+PATTERNS = [(re.compile(r'<(' + sel + r')(?! data-rv)', re.S), r'<\1 data-rv') for sel in SELECTORS]
+
+
+def apply():
+    touched = 0
+    for directory, _, files in os.walk(SITE):
+        for name in files:
+            if not name.endswith('.html') or name.startswith('_'):
+                continue
+            path = os.path.join(directory, name)
+            text = open(path, encoding='utf-8').read()
+            before = text
+            for pattern, replacement in PATTERNS:
+                text = pattern.sub(replacement, text)
+            if text != before:
+                open(path, 'w', encoding='utf-8').write(text)
+                touched += 1
+    return touched
+
+
+if __name__ == '__main__':
+    print('pages touched', apply())

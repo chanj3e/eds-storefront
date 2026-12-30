@@ -1,5 +1,7 @@
 # EDS — Al Esraa Dental Store (storefront)
 
+## What it is
+
 A complete, production-style storefront for **Al Esraa Dental Store** (الإسراء), a dental-supplies shop in Damietta and Kafr El Sheikh, Egypt. Arabic-first, right-to-left, built around the shop's real catalogue: 254 products, 36 brands, 22 categories, real prices in EGP.
 
 The site is fully static. There is no backend, no database and no payment gateway: the cart and orders live in the browser's `localStorage`, and an order is handed to the shop as a pre-filled WhatsApp message.
@@ -12,7 +14,7 @@ The site is fully static. There is no backend, no database and no payment gatewa
 - Motion with `IntersectionObserver` and CSS transforms only, and it honours `prefers-reduced-motion`.
 - Cart, checkout, order confirmation and order tracking are client-side, persisted in `localStorage`.
 
-## Run it locally
+## How to run it
 
 No install step. Serve the `site/` folder over HTTP (opening the files directly also mostly works, but relative links and the cart behave better over HTTP):
 
@@ -22,34 +24,50 @@ python3 -m http.server 8080
 # open http://localhost:8080
 ```
 
-## Rebuild the pages from the catalogue
+## Rebuild the site
 
-The generated HTML is committed, so you only need this if you change the data or the templates:
+`site/` is build output and is not in the repository. One command regenerates all of it from
+`src/` and `data/`:
 
 ```bash
-python3 build/build.py        # regenerates every page into site/
-python3 build/add_reveal.py   # re-applies the scroll-reveal attributes
+python3 build/build.py        # copies src/ into site/ and writes all 286 pages
 ```
 
-`build/build_lib.py` holds the shared layout, head, cards and asset links; the other `build_*.py` files own one page family each.
+Nothing else is needed; `build.py` also runs the scroll-reveal pass. To serve what it produced:
 
-## Configuration
-
-`site/assets/js/config.js` — one object:
-
-```js
-window.EDS_CONFIG = {
-  wa: "201000000000",   // store WhatsApp number, digits only, international format
-  storeName: "EDS — الإسراء"
-};
+```bash
+python3 -m http.server 8080 --directory site
 ```
 
-The number in this repository is a **placeholder**. Set the real store number before deploying; leaving it empty hides every WhatsApp button, which also disables checkout hand-off.
+`build/build_lib.py` holds the shared layout, head, cards and asset links; the other `build_*.py`
+files own one page family each.
 
 ## File map
 
 ```
-site/                     the deployable site
+src/                      hand-written source that the build copies into site/
+  assets/css/             style.css (layout), theme.css (visual language + responsive), motion.css, fonts.css
+  assets/js/              config.js, app.js (cart, checkout, listing, tracking), motion.js
+  img/p/                  product photography
+  img/                    category and hero imagery
+  fonts/                  self-hosted Arabic webfonts (no third-party font requests)
+  robots.txt, sitemap.xml
+
+data/                     the catalogue
+  products_norm.json      name, brand, category, price, compare-at price, images, variants, specs
+  cats.json               category slugs with English and Arabic names
+
+build/                    Python page generators (standard library only)
+  build.py                copies src/ into site/ and runs every generator
+  build_lib.py            shared layout, head, cards, CSS/JS links, catalogue loading
+  build_home.py           home, students, dentists
+  build_shop.py           shop, category, offers, brands
+  build_products.py       the 254 product pages
+  build_static.py         cart, checkout, order, track, about, branches, contact, faq, shipping, 404
+  add_reveal.py           adds the scroll-reveal attribute to the blocks that fade in
+  mobile.css              mobile breakpoint source that is appended into theme.css
+
+site/                     output: not committed, produced by build/build.py
   index.html              home: hero, journey cards, category strip, offers band, best sellers, trust strip, branches
   shop.html               product listing: search, category and brand filters, sorting, load-more
   offers.html             discounted products only
@@ -63,25 +81,7 @@ site/                     the deployable site
   order.html              order confirmation + WhatsApp hand-off
   track.html              order lookup by order id
   about.html  faq.html  shipping.html  branches.html  contact.html  404.html
-  assets/css/             style.css (layout), theme.css (visual language + responsive), motion.css, fonts.css
-  assets/js/              config.js, app.js (cart, checkout, listing, tracking), motion.js
-  img/p/                  product photography
-  img/                    category and hero imagery
-  fonts/                  self-hosted Arabic webfonts (no third-party font requests)
-
-build/                    Python page generators (stdlib only)
-  build.py                runs every generator
-  build_lib.py            shared layout, head, cards, CSS/JS links, catalogue loading
-  build_home.py           home, students, dentists
-  build_shop.py           shop, category, offers, brands
-  build_products.py       the 254 product pages
-  build_static.py         cart, checkout, order, track, about, branches, contact, faq, shipping, 404
-  add_reveal.py           post-processes every page with scroll-reveal attributes
-  mobile.css              mobile breakpoint source that is appended into theme.css
-
-data/
-  products_norm.json      the catalogue: name, brand, category, price, compare-at price, images, variants, specs
-  cats.json               category slugs with English and Arabic names
+  assets/, img/, fonts/   copied from src/
 
 tools/                    quality scripts used while building (need Python 3 + a local Chrome)
   linkcheck.py            crawls every page and checks every internal link
@@ -93,7 +93,20 @@ tools/                    quality scripts used while building (need Python 3 + a
   live_check.py           smoke test of the deployed site
 ```
 
-The scripts expect this repository layout (`site/`, `data/`, `tools/`) and write screenshots into `shots/`.
+The scripts expect this repository layout (`src/`, `data/`, `tools/`), a built `site/`, and write screenshots into `shots/`.
+
+## Configuration
+
+`site/assets/js/config.js` — one object:
+
+```js
+window.EDS_CONFIG = {
+  wa: "201000000000",   // store WhatsApp number, digits only, international format
+  storeName: "EDS — الإسراء"
+};
+```
+
+The number in this repository is a **placeholder**. Set the real store number before deploying; leaving it empty hides every WhatsApp button, which also disables checkout hand-off.
 
 ## Data and privacy
 

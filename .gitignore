@@ -9,3 +9,6 @@ __pycache__/
 
 # Node (not used by the site, but keeps a stray install out of the repo)
 node_modules/
+
+# The built storefront: produced by build/build.py, never committed
+site/
