@@ -1,0 +1,1804 @@
+{
+ "apex-rotary": {
+  "title": "Apex and Rotary",
+  "items": []
+ },
+ "autoclaves": {
+  "title": "Autoclaves",
+  "items": []
+ },
+ "boxes-organizers": {
+  "title": "Boxes & Organizers",
+  "items": [
+   {
+    "slug": "gt-max-box",
+    "name": "GT-Max Box",
+    "prices": [
+     "EGP 175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtpy8j3v14mh01lc9bnhaekk_cmfzgl9y70sj001hnd8l7ax9c_IMG-7478.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtpy8jct14mi01lcctnxbkyf_58038AA3-233D-4300-A87A-4610FF4FB35B.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "plastic-box",
+    "name": "Plastic Box",
+    "prices": [
+     "EGP 50"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmm0lk3w400tk01k4fyi878td_blue_Plastic.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmkzluycs00fo01gnf4mzhitu_IMG_9353.webp&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "burs": {
+  "title": "Burs",
+  "items": [
+   {
+    "slug": "rotex-bur-holder",
+    "name": "Rotex Bur Holder",
+    "prices": [
+     "EGP 135"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmmj6l0r202bg01gpay1873wr_17b9d596-c3c8-4604-9c29-3b6b8dea4ac9.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "high-quality-carbide-330-bur",
+    "name": "High Quality Carbide 330 Bur",
+    "prices": [
+     "EGP 95"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf5x4p01giu01hn5vigfjhk_cmgf5wkju1gir01hnfe3yepfj_D7800_1__10436.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf5x3xm1git01hnfkh60ee8_cmgf5wyp31gis01hngdv97s0d_imes.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "high-quality-carbide-fissure-bur",
+    "name": "High Quality Carbide 245 Bur",
+    "prices": [
+     "EGP 95"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1v7ae1jsl01hn2p4626gq_bd2f174e10d2226ff3f62cf67eb3b0e3-optimized.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "carbide-stone-high-speed-burs-made-in-china",
+    "name": "Carbide Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 40"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjncnj0ocw01hnfvioglgs_Screenshot_2025-09-24_at_08-28-45_Midwest_Once_Carbides_Shop_online_Dentsply_Sirona_USA.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz83r710rr301hn963i12jz_Straight-Fissure-Long-Carbide-Burs.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "endo-z-bur-with-safety-end",
+    "name": "Endo Z Bur with Safety End (Made in China)",
+    "prices": [
+     "EGP 45"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjbpc00ocp01hnbz493w0v_08fdd4ec7332cd52018f42c05387823f-optimized.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjboir0oco01hnh9zucq62_bur-z.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-round-long-shank",
+    "name": "Diamond Stone, Round Long Shank",
+    "prices": [
+     "EGP 25"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxj9d320ocm01hn3ymk5nvf_849730.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-made-in-china",
+    "name": "Diamond Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 8"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxiidl80oc301hngkpr9xxt_burs.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxhaws40ob301hnesrfcqvi_diaswiss-switzerland-758-1200x1200.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "bur-holder-metal-with-rubber",
+    "name": "Bur Holder Metal with Rubber",
+    "prices": [
+     "EGP 220"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwkjyq50mh801hn8mxh56hx_24-holes-dental-burs-holder-with-silicone38522960153.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwkk0fn0mha01hn3uxlba53_Screenshot_2025-09-23_at_16-02-46_Bur_Holder_Metal_with_Rubber_24_Holes.png&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "casts-teeth": {
+  "title": "Casts & Acrylic Teeth",
+  "items": [
+   {
+    "slug": "ramsis-cast",
+    "name": "Ramsis Cast",
+    "prices": [
+     "EGP 375"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmguss08p096401kibror4948_CastRamses.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "acrylic-ramsis-teeth",
+    "name": "Acrylic Ramsis Teeth",
+    "prices": [
+     "EGP 3.50"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwld1xd0mjz01hn89em1r8o_Screenshot_2025-09-22_at_11-03-12_Acrylic_Ramses_Teeth__E2_80_93_Dental_Student_Shop.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmg1cvgk90vo701hnb2qn4cdq_numerotation-des-dents-odontogramme.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "acrylic-elbanna-teeth",
+    "name": "Acrylic Elbanna Teeth",
+    "prices": [
+     "EGP 1.50"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwlch8c0mjw01hn663jdbh8_Screenshot_2025-09-22_at_11-03-31_Acrylic_Elbanna_Teeth__E2_80_93_Dental_Student_Shop.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmg1czmaq0vo801hnge1cde94_numerotation-des-dents-odontogramme.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "cast-al-banna",
+    "name": "Al Banna Cast with Articulator",
+    "prices": [
+     "EGP 260"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgusliqs095p01ki716088t2_arti.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmguslhqe095o01kigwko0trh_art31i.jpg&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "composites": {
+  "title": "Composites",
+  "items": [
+   {
+    "slug": "ivoclar-tetric-n-ceram-2-composite-a2",
+    "name": "Ivoclar Tetric N Ceram 2 Composite A2",
+    "prices": [],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupq4sbp2da101lcb7zz522n_Composite_Tetric_in_A2.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupq4s8p2da001lc27ih4q8n_Composite_Tetric_in_A2.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "compule-dispenser-gun",
+    "name": "Compule Dispenser Gun",
+    "prices": [
+     "EGP 250"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupp0nxz2d8101lc4uy11ol5_Composite_Compule_Gun.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "hey-tec-nc-nano-ceramic-composite-a2",
+    "name": "HEY TEC-NC Nano Ceramic Composite A2",
+    "prices": [
+     "EGP 1,265"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupo30oc2d6x01lc9kqvfoy2_heydent.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "neo-spectra-st-effects-d3-compules",
+    "name": "Neo Spectra ST Effects D3 Compules",
+    "prices": [
+     "EGP 170"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupnrxfo2d6a01lc91al0zoi_3160022285.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupnrxbp2d6901lcebokfnps_703961e7-76b5-41d6-81cc-d78a83e1bae1.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "neo-spectra-st-effects-d1-compules",
+    "name": "Neo Spectra ST Effects D1 Compules",
+    "prices": [
+     "EGP 170"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupnrfxc2d6801lcajfl8h24_19ed60d446e_811fd35d416a.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupnrful2d6701lcgbvv8b6t_as.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "neo-spectra-st-effects-compule-e1",
+    "name": "Neo Spectra ST Effects E1 Compules",
+    "prices": [
+     "EGP 185"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupnd72e2d5l01lc3t00ebeo_6066382735.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupnsc4p2d6c01lc45jdga99_703961e7-76b5-41d6-81cc-d78a83e1bae1.webp&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "dental-units": {
+  "title": "Units",
+  "items": []
+ },
+ "disposables": {
+  "title": "Disposables",
+  "items": [
+   {
+    "slug": "white-latex-gloves",
+    "name": "White Latex Gloves",
+    "prices": [
+     "EGP 175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtyra8sl1f8w01lcfwejha0o_3667.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtyra91m1f8y01lcggm31njl_UNIGLOVES-GM002-SUPERGRIP-NATURAL-LATEX-DISPOSABLE-GLOVES-pj-01.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "plastic-cups-100pcs",
+    "name": "Plastic Cups (100 pcs)",
+    "prices": [
+     "EGP 30"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmth0xpzx0tn201lc5jg24ok8__D8_AA_D8_B9_D8_B1_D9_81_D9_88_D8_A7-_D8_B9_D9_84_D9_89-_D8_A3_D9_87_D9_85-4-_D9_85_D8_B5_D8_A7_D9_86_D8_B9-_D8_A7_D9_83_D9_88_D8_A7_D8_A8-_D8_A8_D9_84_D8_A7_D8_B3_D8_AA_D9_8A_D9_83-_D9_81_D9_89-_D9_85_D8_B5_D8_B1-1.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "ethly-alcohol-spray-70",
+    "name": "Ethyl Alcohol Spray 70% (1L)",
+    "prices": [
+     "EGP 55"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsk5bbs050i01gnbtyd4gpc_Gemini_Generated_Image_awsx8xawsx8xawsx.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "dental-wrapping",
+    "name": "Dental Wrapping",
+    "prices": [
+     "EGP 65"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsid7nr04xi01gn8pds46hx_Gemini_Generated_Image_a8p1hea8p1hea8p1.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsiben504xa01gn2nwr4ubr_pl130027126-disposal_dental_barrier_film_4_x_6_x_1200_pcs_medical_barrier_film_plastic_wrap.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "dental-napkin",
+    "name": "Dental Napkin",
+    "prices": [
+     "EGP 75"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlo3s1kd04mp01gnc7ra4vcc_eVjcpjP5zcMrdCr2gCkWB0qZpFSUESvDFpSQOq7m.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlo3svju04mw01gngi8r1kkp_csm_220500_teqler_dentalservietten_2_neu_6__93ae1ab397.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "nitrite-pink-gloves",
+    "name": "Nitrile Pink Gloves",
+    "prices": [
+     "EGP 175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgusbd3l095d01ki9si581ht_pink_glaves.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgusbdxv095e01kienrg8od7_NitrilePinkGloves.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "latex-glaves",
+    "name": "Nitrile Gloves",
+    "prices": [
+     "EGP 165"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgurzv4l094m01ki0mn059yi__D8_AC_D9_88_D8_A7_D9_86_D8_AA_D9_8A__D9_84_D8_A7_D8_AA_D9_83_D8_B3__D8_A7_D9_84_D9_88_D8_B3_D8_A7_D9_85-file-1721469369548.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtypqncu1f6k01lc7aqfgwi9_GUSTO-Nitrile-Gloves-Disposable-Latex-Free-Cleaning-Gloves-Large-100-Pack_bcdbad36-8373-4107-b755-3956f5182f93.ac0fabe1936c8b0b78f8273d2080747c.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "five-starover-gloves",
+    "name": "Five Star Over Gloves",
+    "prices": [
+     "EGP 8"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwi0cmb0m5t01hn77uk3udb_FiveStarovergloves.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "face-mask",
+    "name": "Face Mask",
+    "prices": [
+     "EGP 3"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz9wba80rv001hnejzq0rkx_lvl3black2.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz9w8ma0ruz01hn6mso9ahg_lvl3blue.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "alcohol-spray",
+    "name": "Alcohol Spray 75% (120ml)",
+    "prices": [
+     "EGP 15"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfchq9xu5vjo01ks5gox26bn_62440.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   }
+  ]
+ },
+ "endodontic-supplies": {
+  "title": "Endodontic Supplies",
+  "items": [
+   {
+    "slug": "twizer",
+    "name": "Tweezer",
+    "prices": [
+     "EGP 45"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtplouwy149r01lc2ujwbtki_preview.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtplov4h149t01lc6imma8zq_515k2kNNgmL.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "plastic-cups-100pcs",
+    "name": "Plastic Cups (100 pcs)",
+    "prices": [
+     "EGP 30"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmth0xpzx0tn201lc5jg24ok8__D8_AA_D8_B9_D8_B1_D9_81_D9_88_D8_A7-_D8_B9_D9_84_D9_89-_D8_A3_D9_87_D9_85-4-_D9_85_D8_B5_D8_A7_D9_86_D8_B9-_D8_A7_D9_83_D9_88_D8_A7_D8_A8-_D8_A8_D9_84_D8_A7_D8_B3_D8_AA_D9_8A_D9_83-_D9_81_D9_89-_D9_85_D8_B5_D8_B1-1.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "rotex-bur-holder",
+    "name": "Rotex Bur Holder",
+    "prices": [
+     "EGP 135"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmmj6l0r202bg01gpay1873wr_17b9d596-c3c8-4604-9c29-3b6b8dea4ac9.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "mani-h-files-l25-1",
+    "name": "Mani H Files L25",
+    "prices": [
+     "EGP 185"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlxpawwa0cxu01gn94mqdopi_cmfzmlkjk0sy801hn7ih27njh_h-files-25mm_1__1.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "ethly-alcohol-spray-70",
+    "name": "Ethyl Alcohol Spray 70% (1L)",
+    "prices": [
+     "EGP 55"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsk5bbs050i01gnbtyd4gpc_Gemini_Generated_Image_awsx8xawsx8xawsx.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "dental-wrapping",
+    "name": "Dental Wrapping",
+    "prices": [
+     "EGP 65"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsid7nr04xi01gn8pds46hx_Gemini_Generated_Image_a8p1hea8p1hea8p1.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsiben504xa01gn2nwr4ubr_pl130027126-disposal_dental_barrier_film_4_x_6_x_1200_pcs_medical_barrier_film_plastic_wrap.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "dental-napkin",
+    "name": "Dental Napkin",
+    "prices": [
+     "EGP 75"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlo3s1kd04mp01gnc7ra4vcc_eVjcpjP5zcMrdCr2gCkWB0qZpFSUESvDFpSQOq7m.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlo3svju04mw01gngi8r1kkp_csm_220500_teqler_dentalservietten_2_neu_6__93ae1ab397.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "nitrite-pink-gloves",
+    "name": "Nitrile Pink Gloves",
+    "prices": [
+     "EGP 175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgusbd3l095d01ki9si581ht_pink_glaves.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgusbdxv095e01kienrg8od7_NitrilePinkGloves.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "syringe-needle",
+    "name": "Side-Vented Needle",
+    "prices": [
+     "EGP 5"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgr5hyij03vy01kicxwi3ipo_IMG_1716.jpeg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgr5ibtj03vz01ki9u2o3m8c_IMG_1713.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "gutta-percha-points-4-taper-made-in-china",
+    "name": "Meta Gutta Percha Points (4% Taper)",
+    "prices": [
+     "EGP 125"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqu63h1htd01hn57yn63bc_meta-gutta-percha-points-special-taper-4-caa9a17f-428f-4a20-adea-be1eac621837.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "fanta-pepsi-gold-rotary-files",
+    "name": "Fanta Pepsi Gold Rotary Files",
+    "prices": [
+     "EGP 300"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfow3g21hph01hnep2sd7o5_25703_1.jpeg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlo9ynsr052s01gnb3ca69gl_pe.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "zical-sealer",
+    "name": "Prevest Zical Root Canal Sealer",
+    "prices": [
+     "EGP 400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmge311f01erx01hn1ehe537g_24946_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "%D9%83%D9%88%D8%A8%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A8%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D9%83-%D8%B4%D9%81%D8%A7%D9%81-100-%D9%82%D8%B7%D8%B9%D8%A9",
+    "name": "كوبايات بلاستيك شفاف 100 قطعة",
+    "prices": [
+     "EGP 25"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmge2sf5d1er901hn18bxdsfh_axiFwkWMTYua3yo0ms7e6HzyZLGYdHG17XpOZERW.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "mopex-pro-endomotor-sinirgia",
+    "name": "Mopex Pro Endomotor - (Sinirgia)",
+    "prices": [
+     "EGP 13,400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmg1bc8jk0vl801hn64al7s0e_Mopex_Pro.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmg1bc7qo0vl701hn242shu1u_9f5785368495dda770d7cc7e2b57c2d2.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "mani-h-files-l25",
+    "name": "High Copy H Files",
+    "prices": [
+     "EGP 55"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfzmlkjk0sy801hn7ih27njh_h-files-25mm_1__1.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtgz78bm0th201lcdimn2zyn_ManiH-Files.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "mac-x-ray-films-liquid",
+    "name": "MAC X-Ray Films & Liquid",
+    "prices": [
+     "EGP 1,650"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfzkdmgc0ssc01hn5hzugjx9_Generated_Image_September_25__2025_-_6_22PM.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "carbide-stone-high-speed-burs-made-in-china",
+    "name": "Carbide Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 40"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjncnj0ocw01hnfvioglgs_Screenshot_2025-09-24_at_08-28-45_Midwest_Once_Carbides_Shop_online_Dentsply_Sirona_USA.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz83r710rr301hn963i12jz_Straight-Fissure-Long-Carbide-Burs.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-round-long-shank",
+    "name": "Diamond Stone, Round Long Shank",
+    "prices": [
+     "EGP 25"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxj9d320ocm01hn3ymk5nvf_849730.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-made-in-china",
+    "name": "Diamond Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 8"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxiidl80oc301hngkpr9xxt_burs.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxhaws40ob301hnesrfcqvi_diaswiss-switzerland-758-1200x1200.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "cement-spatula",
+    "name": "Spatula Cement",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwllflk0mkl01hn4osxh1mq_cement_spatula.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "condenser",
+    "name": "Condenser",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwljxj70mkh01hn9vvngekh_condenser.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "poutch",
+    "name": "Dental Pouch",
+    "prices": [
+     "EGP 1"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfzefjyy0s9f01hne8z2apg8_Screenshot_2025-09-25_at_15-38-16_Sterilization_Pouches_5cm_for_burs.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "x-ray-film-holder",
+    "name": "X Ray Film Holder",
+    "prices": [
+     "EGP 4"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwl4xsg0mj601hn47y7h6i4_Screenshot_2025-09-20_at_21-07-31_X_Ray_Film_Holder__E2_80_93_Dental_Student_Shop.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "endo-spong",
+    "name": "Endo Spong",
+    "prices": [
+     "EGP 10"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwl2tb20miz01hn40y4di2w_endosponge.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   }
+  ]
+ },
+ "equipment": {
+  "title": "Equipment & Devices",
+  "items": [
+   {
+    "slug": "e-connect-pro-epex-pro-eighteeth",
+    "name": "E-connect Pro & Epex Pro - (Eighteeth)",
+    "prices": [
+     "EGP 20,000"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8s0a8p1uf501lcgz0ohkew_E-connectPro_E-pex_burned_c9a46100-6130-4780-8fc8-021204b5c030.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "epex-pro",
+    "name": "Epex Pro - (Eighteeth)",
+    "prices": [
+     "EGP 7,500"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8rvclq1uf401lc036qc1ck_57751469Copy_3420-EPEXP.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "e-connect-pro",
+    "name": "E-connect Pro - (Eighteeth)",
+    "prices": [
+     "EGP 13,500"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8rugoo1uf301lc51tp3o4y_eco.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "dr-finder-ultra-apex-locator-sinirgia",
+    "name": "Dr.Finder Ultra Apex Locator - (Sinirgia)",
+    "prices": [
+     "EGP 12,400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8p9l9m1uci01lc48o934xp_apex.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "bomedent-apex-locator",
+    "name": "Bomedent Apex Locator",
+    "prices": [
+     "EGP 8,500"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8oznfb1uc101lcaf1peem0_bomedent-apex-locator.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "wismy-endomotor",
+    "name": "Wismy Endomotor",
+    "prices": [
+     "EGP 15,500"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8oyqpw1uc001lc29a3er56_wismy-endo-motor.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8oyqjk1ubz01lcgomz1vmb_2361_4.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "bundle-dr-finder-mopex-pro-sinirgia",
+    "name": "Bundle Dr.Finder Ultra & Mopex Pro - (Sinirgia)",
+    "prices": [
+     "EGP 25,300"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8ribwf1ueq01lc7oru8v9m_bu.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8pak6n1ucm01lc76at84da_apex.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "mopex-pro-endomotor-sinirgia",
+    "name": "Mopex Pro Endomotor - (Sinirgia)",
+    "prices": [
+     "EGP 13,400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmg1bc8jk0vl801hn64al7s0e_Mopex_Pro.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmg1bc7qo0vl701hn242shu1u_9f5785368495dda770d7cc7e2b57c2d2.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "dr-finder-apex-locator-sinirgia",
+    "name": "Dr.Finder Apex Locator - (Sinirgia)",
+    "prices": [
+     "EGP 10,500"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8p7v3r1uc901lc2tyv9gh5_dr_finder.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmu8p7vcp1ucb01lceaxi38yx_maxresdefault.webp&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "fixed-prosthodontics": {
+  "title": "Fixed Prosthodontics",
+  "items": [
+   {
+    "slug": "riva-light-cure-capsules-a2-glass-ionemer-restrative",
+    "name": "Riva Light Cure Capsules A2 | Glass Ionomer Restorative",
+    "prices": [
+     "EGP 135"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmltxzpds06oh01gnh8ecgwpr_Xb1wgXX15ogcEbTL7ysLv6MRjzvS1UmJyQYMKFbb.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmltxzofd06og01gn6qrx04hi_DKaQddptayyfb3rVIp7WFV2u3sMo0OHPUTuM6RkV.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "lascod-kromopansil-addition-silicone-small-kit",
+    "name": "Lascod KromopanSil Addition Silicone Small Kit",
+    "prices": [
+     "EGP 1,400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmltxour106nz01gnfh9maqwn_42406_1.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "bms-sili-kit",
+    "name": "BMS Sili Small Kit",
+    "prices": [
+     "EGP 730"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlvhyeoi08tk01gnfo9kaish_BMS-SILIBOX.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "zetaplus-mini-kit",
+    "name": "ZetaPlus Mini Kit",
+    "prices": [
+     "EGP 725"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmltxcjmm06mo01gn32l9esl5_5FmdoU9lCw5Tmtf1j2iIzLxVMRjgLJsjhOMIhrVi.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmltxciwu06mn01gn06ba5mnz_CFXgvoG0Dv6teqbpTG3xBTD2i1L0OI42Vn7Wl0xN.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "plastic-tray",
+    "name": "Dental Plastic Tray",
+    "prices": [
+     "EGP 15"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmltwr1su06l301gn1mo98606_TJIOzYgIAr8OM3bATmUvPsqUEjnXPZ5jB0z5UCa8.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "bisco-all-bond-universal-4ml-1",
+    "name": "Bisco All Bond Universal 4ml",
+    "prices": [
+     "EGP 2,175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsjqbun04zi01gn2pzr5q95_Screenshot_2026-02-18_at_23-30-17__1__Instagram.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsjqd2104zk01gndivpfszq_ALL-BOND-UNIVERSAL_1024x1024.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "lascod-silaxil-catalyst-60ml",
+    "name": "Lascod Silaxil Catalyst 60ml",
+    "prices": [
+     "EGP 520"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsijryc04xu01gncyiahr2s_657848669db7e.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "fiber-post-kit-china-20pcs",
+    "name": "Fiber Post Kit China (20Pcs) With 4 Drills",
+    "prices": [
+     "EGP 115"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8m63302nm01gng1b9hobt_IvckrgaJSypucenL6VXiziO1mlzGfEeKsTAnH0xC.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8m58r02nl01gn8qjc7qub_41FY1E-D5VL._AC_UF1000_1000_QL80_.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "box-dental-fiber-set-20-pcs-fiber-post-with-4-drills",
+    "name": "Box Dental Fiber Set 20 Pcs Fiber Post With 4 Drills",
+    "prices": [
+     "EGP 120"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8klxr02nk01gnezds3ey4_sf_fiber_post.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8kl3502nj01gn5n2kbvha_51yG4Wf4tPL._AC_UF894_1000_QL80_.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "mani-gates-drill",
+    "name": "Mani Gates Drill",
+    "prices": [
+     "EGP 60"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8g3ls02ng01gn9yi769p7_jlhl.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8g4t502ni01gnhq7mb4o5_img_x500_60ffe522debd10-26268301-49743290.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "nic-peeso-reamer-endo-drills-28mm",
+    "name": "NIC® Peeso Reamer Endo Drills 28mm",
+    "prices": [
+     "EGP 60"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8bz3u02ne01gnfufx51ri_Gemini_Generated_Image_8wj2x88wj2x88wj2.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr8byae02nd01gn6spngqdo_726304-1-1200Wx1200H.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "han-core-dual-cured-core-build-up-composite",
+    "name": "HAN Core | Dual-Cured Core Build-Up Composite",
+    "prices": [
+     "EGP 715"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr84qfl02nc01gndhaofgj3_Gemini_Generated_Image_z0otvtz0otvtz0ot.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "charm-core-dual-cured-core-build-up-composite-1-syring",
+    "name": "Charm Core | Dual-cured Core Build-up Composite 5 ml",
+    "prices": [
+     "EGP 725"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr7zxl902na01gn7ivc5ms7_DWNPMCHKEF511202316585_denkist-charm-core.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "etch-plus-3ml",
+    "name": "Etch Plus 3ml",
+    "prices": [
+     "EGP 55"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr7wvzv02n701gndnf18e2z_Gemini_Generated_Image_o6t3no6t3no6t3no.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr7wv8d02n601gneyom4ji8_Gemini_Generated_Image_732vhy732vhy732v_1_.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "b-etch-toothmate-6gm",
+    "name": "B-Etch Toothmate 6gm",
+    "prices": [
+     "EGP 60"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr7h9ic02mp01gn7xwne77r_Gemini_Generated_Image_qy9i1hqy9i1hqy9i.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr7lrot02mv01gn29x0gqpw_B-Etch.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "top-etchant-5g",
+    "name": "Top Etchant 5g",
+    "prices": [
+     "EGP 50"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr79e1302mg01gn0l7nb9ds_Gemini_Generated_Image_lvthsklvthsklvth.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlr779u502mf01gnai56h71b_Gemini_Generated_Image_7c6tsr7c6tsr7c6t.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "ramsis-cast",
+    "name": "Ramsis Cast",
+    "prices": [
+     "EGP 375"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmguss08p096401kibror4948_CastRamses.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "gluma-bond-universal",
+    "name": "GLUMA Bond Universal",
+    "prices": [
+     "EGP 925"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1dnu41jru01hnd5veg3hv_814046.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1dmub1jrt01hn2q1q4pwl_66061421-gluma-bond-universal-bottle-refill-4ml-01-nena-kulzer-packshot-150dpi-rgb-website-2020-image-1280w-720h.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "micro-bond-brush",
+    "name": "Micro Bond Brush",
+    "prices": [
+     "EGP 35"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh156uz1jra01hn4fqm1z46_CWmeQWOGb16cdTVM9od6exrGaNFWyk1VkZGfMjBH.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "dispensing-gun-for-temporary-crown",
+    "name": "Dispensing Gun For Temporary Crown",
+    "prices": [
+     "EGP 375"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh11jio1jr701hn8kmzale4_Screenshot_2025-10-07_at_23-42-50_Dispensing_Gun_For_Temporary_Crown.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "separating-medium",
+    "name": "Separating Medium",
+    "prices": [
+     "EGP 15"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqdz4h1hrz01hn7xu14pmo_c3c2cc835c7b1405cb1e4fb74f219d08.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "lascod-silaxil-medium-body-140ml",
+    "name": "Lascod Silaxil Medium Body 140ml",
+    "prices": [
+     "EGP 535"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqa7041hru01hnag59buqe_40137_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "lascod-silaxil-light-body-140ml",
+    "name": "Lascod Silaxil Light Body 140ml",
+    "prices": [
+     "EGP 535"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfq9ddv1hrs01hnbs3h85cy_348_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "handae-hantemp-crown-50ml",
+    "name": "HANDAE HanTemp Crown 50ml",
+    "prices": [
+     "EGP 1,400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpvs3i1hqv01hnh165fhln_40129_1.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpvrfl1hqu01hn1p9zdj4h_han-dae-chemical-han-temp-temporary-crown-bridge-materials-htcxx.jpg&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "hand-instruments": {
+  "title": "Hand Instruments",
+  "items": [
+   {
+    "slug": "cement-spatula",
+    "name": "Spatula Cement",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwllflk0mkl01hn4osxh1mq_cement_spatula.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "amalgam-egg-burnisher",
+    "name": "Amalgam Egg Burnisher",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwlkgkm0mki01hn218v1xp9_IMG-4903.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "condenser",
+    "name": "Condenser",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwljxj70mkh01hn9vvngekh_condenser.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "carver-amalgam",
+    "name": "Amalgam Carver",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf4da2a1ggj01hn42du1avx_71KlUfXpHgL._SL1500_.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf4dart1ggk01hn8b1pg6pt_38392_2.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "anatomical-burnisher",
+    "name": "Anatomical Burnisher",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwliphg0mkf01hnaayicgq8_anatomicalburnisher.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "burnisher-ball",
+    "name": "Ball Burnisher",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwli6gm0mkd01hn70ldbo68_burnisher_ball.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "amalgam-carrier",
+    "name": "Amalgam Carrier",
+    "prices": [
+     "EGP 85"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwlhsna0mkb01hna1rq3hqw_amalgam_carrier.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "metalic-mirror",
+    "name": "Metallic Mirror",
+    "prices": [
+     "EGP 40"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwkpqta0mht01hngg8chfn8_mirror.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "tweezer-with-lock",
+    "name": "Pakistan Tweezer with Lock",
+    "prices": [
+     "EGP 55"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwhs2000m4v01hn3kcn2m24_tweezer_lock.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "endo-prop",
+    "name": "Endo prop",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwhp7kw0m4n01hn5u4y79pk_71XOHNvEUhL._UF1000_1000_QL80_.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwhp6q50m4m01hn47qo238q_SurgicalMart-SM1252.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "predontal-prop",
+    "name": "predontal prop",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwhoaoe0m4a01hn5xc440qh_D1010__92522.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwhobev0m4b01hnglov7m5m_iM3-D2003.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "wax-carver",
+    "name": "Wax Carver",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfche6bv5vie01ks0fpz9qph_CT-CVL3-1000x1000.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "wax-knife-large",
+    "name": "Wax Knife",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmf6qesd65chs01ks0jhrd6o8_vKiYGUdpLood7RI20XiElqLZH301fDdSlNnPACiT.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmf6qeqch5chp01kseczzac0r_H2Jgr3s7FL7eBZqy4U0LcZaJLgg26CYHkTdbxtR8.webp&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "handpieces": {
+  "title": "Handpieces & Rotary",
+  "items": [
+   {
+    "slug": "shm-contra-high-speed-8-coolant-holes",
+    "name": "SHM Contra High Speed 8 Coolant Holes",
+    "prices": [
+     "EGP 2,000"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtgazlrf0stq01lc7jz60d4i_46551_1.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtgazlng0stp01lc8f5nfnum_image.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "endo-z-bur-with-safety-end",
+    "name": "Endo Z Bur with Safety End (Made in China)",
+    "prices": [
+     "EGP 45"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjbpc00ocp01hnbz493w0v_08fdd4ec7332cd52018f42c05387823f-optimized.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjboir0oco01hnh9zucq62_bur-z.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-round-long-shank",
+    "name": "Diamond Stone, Round Long Shank",
+    "prices": [
+     "EGP 25"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxj9d320ocm01hn3ymk5nvf_849730.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-made-in-china",
+    "name": "Diamond Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 8"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxiidl80oc301hngkpr9xxt_burs.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxhaws40ob301hnesrfcqvi_diaswiss-switzerland-758-1200x1200.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "contra-apple",
+    "name": "Contra Apple A1 High Speed",
+    "prices": [
+     "EGP 1,600"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfchwlz65vka01ksaina84uo_IMG-2767.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfchwkll5vk801ksd4ig579y_47843_1.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "contra-coxo-high-speed-4-hole-push-button",
+    "name": "Contra Coxo High Speed 6 hole Push Button",
+    "prices": [
+     "EGP 2,850"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmf8ngie15m2q01ks6jt48f04_Blue_Simple_Umbrella_Sale_Facebook_Cover-1100x1100.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfchx0mc5vkc01ks6o9oc5pv__D9_87_D8_A7_D9_86_D8_AF-_D8_A8_D9_8A_D8_B3-_D9_83_D9_88_D9_86_D8_AA_D8_B1_D8_A7-6-_D9_87_D9_88_D9_84-_D9_85_D8_A7_D8_B1_D9_83_D8_A9-_D9_83_D9_88_D8_B3_D9_83_D9_88-1.webp&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "isolation": {
+  "title": "Isolation",
+  "items": [
+   {
+    "slug": "waxed-dental-floss",
+    "name": "Waxed Dental Floss",
+    "prices": [
+     "EGP 50"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupptcbu2d9d01lc13jl6vpu_waxed_dental_floss.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "vaseline",
+    "name": "Vaseline",
+    "prices": [
+     "EGP 45"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupp1qgw2d8601lc58nh1qsy__D9_81_D8_A7_D8_B2_D9_84_D9_8A_D9_86-2.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "metal-frame",
+    "name": "Rubber Dam Metal Frame",
+    "prices": [
+     "EGP 50"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlvjiq3608yn01gn70ff2vhc_347-0001-1200x1200.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "flamingo-rubber-dam-box-heavy-1-pack-36-pcs",
+    "name": "Flamingo Rubber Dam Box Heavy (1 Pack 36 Pcs)",
+    "prices": [
+     "EGP 335"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlvjeifi08y201gn6c7e6r08_Flamingo_Rubber_Dam.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "carbide-stone-high-speed-burs-made-in-china",
+    "name": "Carbide Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 40"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjncnj0ocw01hnfvioglgs_Screenshot_2025-09-24_at_08-28-45_Midwest_Once_Carbides_Shop_online_Dentsply_Sirona_USA.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz83r710rr301hn963i12jz_Straight-Fissure-Long-Carbide-Burs.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-made-in-china",
+    "name": "Diamond Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 8"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxiidl80oc301hngkpr9xxt_burs.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxhaws40ob301hnesrfcqvi_diaswiss-switzerland-758-1200x1200.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "clamps",
+    "name": "Pakistan Rubber Dam Stainless Steel Clamps",
+    "prices": [
+     "EGP 30"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpkxn61hqg01hn6lh48ap1_81l6JCnLxML.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "rubber-dam",
+    "name": "MD - Rubber Dam (36 Sheet)",
+    "prices": [
+     "EGP 350"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz7v6mx0rqm01hn9x38grjz_30145_8507.jpeg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwldo120mk001hn7jzict0b_Screenshot_2025-09-20_at_21-19-53_Rubber_Dam__E2_80_93_Dental_Student_Shop.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "rubber-dam-punch",
+    "name": "Rubber Dam Punch - Pakistani",
+    "prices": [
+     "EGP 385"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwkvzwj0mic01hn1lj84shv_punsher2.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "holder",
+    "name": "Rubber Dam Clamp Forceps Holder - Pakistani",
+    "prices": [
+     "EGP 275"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwkv8j20mia01hn1cwq7ebp_holder.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "dental-floss",
+    "name": "Dental Floss",
+    "prices": [
+     "EGP 45"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwhw4k70m5g01hn2tpc2mzf_IMG-5477.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   }
+  ]
+ },
+ "loupes": {
+  "title": "Loupes",
+  "items": []
+ },
+ "matrices": {
+  "title": "Matrices & Contouring",
+  "items": [
+   {
+    "slug": "celluloid-strips",
+    "name": "Celluloid Strips",
+    "prices": [
+     "EGP 15"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmuppqwsr2d9801lchqul42lw_CelluloidStrips.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmuppqwnc2d9701lc9gwg39ai_31wCCRKy1JL._AC_UF1000_1000_QL80_.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-spoon-matrix",
+    "name": "TOR VM Spoon Matrix",
+    "prices": [
+     "EGP 235"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupo6rth2d7901lc18bx17qn_Spoon_shape_matrix.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupo6rqz2d7801lc8ucifyfd_Spoon_shape_matrixa.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "saddle-metal-matrices-kit-36pcs-made-in-china",
+    "name": "Saddle Metal Matrices Kit 36pcs (Made In China)",
+    "prices": [
+     "EGP 250"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh2rvel1juo01hn1p39032c_cmgfqreiq1hta01hn2r5nctji_2474_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-saddle-metal-matrices-kit-36pcs-original",
+    "name": "TOR-VM Saddle Metal Matrices Kit 36pcs (Original)",
+    "prices": [
+     "EGP 785"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqreiq1hta01hn2r5nctji_2474_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-set-of-sectional-contoured-matrices-100-pcs-original",
+    "name": "TOR-VM Set of Sectional Contoured Matrices - 100 pcs (Original)",
+    "prices": [
+     "EGP 1,175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupohtzv2d7e01lc25wtdh0j_sectional.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupohxfv2d7p01lc1mn98bjg_TriodentSystem.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-saddle-matrices-kit-n-1-310-18pcs-original",
+    "name": "TOR VM Saddle Matrices Kit N 1.310 - 18 pcs (Original)",
+    "prices": [
+     "EGP 430"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqm5gk1hsq01hn1nqnhrjo_48129_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "diamound-wdge-1pcs",
+    "name": "High Quality Diamond Wedge (1 pc)",
+    "prices": [
+     "EGP 65"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqhbtr1hs601hn12xd5uuo_diamond-wedges-refills-50pcs-608082.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "resin-ring-dr-ring-sectional-matrix-system",
+    "name": "Resin Ring Dr Ring Sectional Matrix System",
+    "prices": [
+     "EGP 400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfo9v021hon01hn97ho5pdz_66146f1b4c82a.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfo9wjd1hop01hn77v9fbl9_66146f7b0a4bd.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "sectional-matrix-with-saddle",
+    "name": "Sectional Matrix Kit 100 pcs (Made in China)",
+    "prices": [
+     "EGP 150"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfzf0l1t0sbz01hn0zlhhyma_1-398-e.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "wood-wedge",
+    "name": "Wood Wedges 100 pcs - 4 Colours",
+    "prices": [
+     "EGP 155"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf4expk1ggq01hnggkoe8je_tor-mix-1-e1715957579716.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   }
+  ]
+ },
+ "operative-instruments": {
+  "title": "Operative Instruments",
+  "items": [
+   {
+    "slug": "amalgam-1",
+    "name": "Amalgam",
+    "prices": [
+     "EGP 75"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmtyoch021f3y01lc2r3s047x_Gemini_Generated_Image_5c8k335c8k335c8k.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "saddle-metal-matrices-kit-36pcs-made-in-china",
+    "name": "Saddle Metal Matrices Kit 36pcs (Made In China)",
+    "prices": [
+     "EGP 250"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh2rvel1juo01hn1p39032c_cmgfqreiq1hta01hn2r5nctji_2474_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "pakistan-excavator",
+    "name": "Pakistan Excavator",
+    "prices": [
+     "EGP 30"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1f1bp1jrw01hn3gzpbpbr_32854_1.PNG&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1f0dx1jrv01hn0ylq7gnv_9080_1.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "gluma-bond-universal",
+    "name": "GLUMA Bond Universal",
+    "prices": [
+     "EGP 925"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1dnu41jru01hnd5veg3hv_814046.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1dmub1jrt01hn2q1q4pwl_66061421-gluma-bond-universal-bottle-refill-4ml-01-nena-kulzer-packshot-150dpi-rgb-website-2020-image-1280w-720h.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "bisco-all-bond-universal-4ml",
+    "name": "Bisco All Bond Universal - 0.5 ml",
+    "prices": [
+     "EGP 450"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1c9u51jrq01hn82sx9ufz_HS4IYkPHekitNE8pkWrjWXPjStrFJzBBziYQq4Et.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1c96b1jrp01hnhnrab4zc_ALL-BOND-UNIVERSAL_700x700.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "maxfill-flowable-composite",
+    "name": "MaxFill Flowable Composite",
+    "prices": [
+     "EGP 130"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh19raq1jrg01hn6n418hvn_maxfill-bulk-flow-flowable-kompozit-resin-30887.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh19qoo1jrf01hnfesnazkk_images.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "micro-bond-brush",
+    "name": "Micro Bond Brush",
+    "prices": [
+     "EGP 35"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh156uz1jra01hn4fqm1z46_CWmeQWOGb16cdTVM9od6exrGaNFWyk1VkZGfMjBH.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "contra-apple-low-speed-kit",
+    "name": "Contra Apple Low Speed Kit",
+    "prices": [
+     "EGP 3,200"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh0sg6m1jqs01hn9byybo6q_13_2fb9b814-cbe3-4621-b684-4ba0c041a27f.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh0se9n1jqq01hn15zp3a8m_img_1920x_60eeac04ed6806-67072998-47893850.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-saddle-metal-matrices-kit-36pcs-original",
+    "name": "TOR-VM Saddle Metal Matrices Kit 36pcs (Original)",
+    "prices": [
+     "EGP 785"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqreiq1hta01hn2r5nctji_2474_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-set-of-sectional-contoured-matrices-100-pcs-original",
+    "name": "TOR-VM Set of Sectional Contoured Matrices - 100 pcs (Original)",
+    "prices": [
+     "EGP 1,175"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupohtzv2d7e01lc25wtdh0j_sectional.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupohxfv2d7p01lc1mn98bjg_TriodentSystem.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "tor-vm-saddle-matrices-kit-n-1-310-18pcs-original",
+    "name": "TOR VM Saddle Matrices Kit N 1.310 - 18 pcs (Original)",
+    "prices": [
+     "EGP 430"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqm5gk1hsq01hn1nqnhrjo_48129_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "diamound-wdge-1pcs",
+    "name": "High Quality Diamond Wedge (1 pc)",
+    "prices": [
+     "EGP 65"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqhbtr1hs601hn12xd5uuo_diamond-wedges-refills-50pcs-608082.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "diamound-wdge-made-in-china-1pcs",
+    "name": "Diamond Wedge (1 pc, Made in China)",
+    "prices": [
+     "EGP 10"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfqgpcb1hs301hnhbj37qso_62b8dca0b33e0_Wedge-Family-Perspective-no-background-416x416-og_image.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "dentac-articulating-paper-1pcs",
+    "name": "Dentac Articulating Paper (1 pc)",
+    "prices": [
+     "EGP 15"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpj77i1hqf01hn0adg0cq4_xw8F812J8ULupZEbDXX5PMB7C34b6ndZoo8PbDCQ.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "bms-articulating-paper-1pcs",
+    "name": "BMS Articulating Paper (1 pc)",
+    "prices": [
+     "EGP 25"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpgxgv1hqe01hngi80hw8p_39021de50a7bea6433f594e829e35ef6.jpeg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpgwlt1hqd01hn79up2pr8_49398_1.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "resin-ring-dr-ring-sectional-matrix-system",
+    "name": "Resin Ring Dr Ring Sectional Matrix System",
+    "prices": [
+     "EGP 400"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfo9v021hon01hn97ho5pdz_66146f1b4c82a.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfo9wjd1hop01hn77v9fbl9_66146f7b0a4bd.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "high-quality-carbide-330-bur",
+    "name": "High Quality Carbide 330 Bur",
+    "prices": [
+     "EGP 95"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf5x4p01giu01hn5vigfjhk_cmgf5wkju1gir01hnfe3yepfj_D7800_1__10436.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf5x3xm1git01hnfkh60ee8_cmgf5wyp31gis01hngdv97s0d_imes.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "high-quality-carbide-fissure-bur",
+    "name": "High Quality Carbide 245 Bur",
+    "prices": [
+     "EGP 95"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgh1v7ae1jsl01hn2p4626gq_bd2f174e10d2226ff3f62cf67eb3b0e3-optimized.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "zeffiro-excavator",
+    "name": "Zeffiro Excavator",
+    "prices": [
+     "EGP 695"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf545f31gi001hn85woa07f_22971e56259d0653ff91b314306ff10e.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf5467a1gi101hnalvehe0c_cm41flz9l1fqv01kf8igg1zyo_exc18h-6.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "carbide-stone-high-speed-burs-made-in-china",
+    "name": "Carbide Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 40"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxjncnj0ocw01hnfvioglgs_Screenshot_2025-09-24_at_08-28-45_Midwest_Once_Carbides_Shop_online_Dentsply_Sirona_USA.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfz83r710rr301hn963i12jz_Straight-Fissure-Long-Carbide-Burs.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "diamond-stone-made-in-china",
+    "name": "Diamond Stone High Speed Burs (made in China)",
+    "prices": [
+     "EGP 8"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxiidl80oc301hngkpr9xxt_burs.png&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfxhaws40ob301hnesrfcqvi_diaswiss-switzerland-758-1200x1200.jpg&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "amalgam-egg-burnisher",
+    "name": "Amalgam Egg Burnisher",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwlkgkm0mki01hn218v1xp9_IMG-4903.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "condenser",
+    "name": "Condenser",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwljxj70mkh01hn9vvngekh_condenser.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "carver-amalgam",
+    "name": "Amalgam Carver",
+    "prices": [
+     "EGP 29"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf4da2a1ggj01hn42du1avx_71KlUfXpHgL._SL1500_.jpg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgf4dart1ggk01hn8b1pg6pt_38392_2.jpg&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "orthodontic-instruments": {
+  "title": "Orthodontic Instruments",
+  "items": [
+   {
+    "slug": "angle-plier",
+    "name": "Angle Plier",
+    "prices": [
+     "EGP 185"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfq0qw81hr501hn0k1zcnfm_71tPJPXTkJL._UF894_1000_QL80_.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "adam-plier",
+    "name": "Adam Plier",
+    "prices": [
+     "EGP 185"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgfpzwys1hr401hn4t1gb5fw_43569_1.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   }
+  ]
+ },
+ "polishing": {
+  "title": "Finishing & Polishing",
+  "items": [
+   {
+    "slug": "eve-spiral-wheel",
+    "name": "EVE Spiral Wheel",
+    "prices": [
+     "EGP 600"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmuprqna82dbr01lc0exkh3i2_eve-diacomp-plus-twist-starter-pack-14mm-6pcs-963927.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmuprqn602dbq01lccu6fcklj_UEDC342.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "spiral-wheel-zt-1-pcs",
+    "name": "Spiral Wheel ZT (1 pc)",
+    "prices": [
+     "EGP 150"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmupp9a8o2d8l01lcgnoy1sc8_OIP__3_.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "nylon-polishing-brush",
+    "name": "Nylon Polishing Brush",
+    "prices": [
+     "EGP 2"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmmetpt3z00t201gp6sdjgtg7_ProphyBrushes_d9ff3608-a4a3-4311-a877-9533deaac2e7.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmmetpt2y00qj01la4r9c4twm_gh.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "kitan-polishing-brush",
+    "name": "Kitan Polishing Brush",
+    "prices": [
+     "EGP 6"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmmetomym00t101gpfdieg8mn_25834_1.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmmeton1t0nr101k48wdq0hml_51qMBjca8KL._AC_UF1000_1000_QL80_.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "polish-capsule-1pcs",
+    "name": "Polish Capsule (1 pc)",
+    "prices": [
+     "EGP 15"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsjep1s04z201gnfd4s4e7c_51EV0BC-urL._AC_UL495_SR435_495_.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "qartz-prophylaxis-jars",
+    "name": "Quartz Prophylaxis Polishing Jars",
+    "prices": [
+     "EGP 295"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsj8w4704yx01gn8083h0f3_7_e9f29d4c-0e01-4440-9424-245fec06939c.webp&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "rubyshine-prophylaxis-paste",
+    "name": "Top Prophylaxis Polishing Paste",
+    "prices": [
+     "EGP 85"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsj7ixm04yu01gnhryj0ax3_46975_1.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlsj7jth04yv01gng7eicjit_Ruby-Shine-150-g-RubyDent---SUB25520_4poziom.webp&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "finishing-and-polishing-strips-25pcs",
+    "name": "Finishing and Polishing Strips 25pcs (Original)",
+    "prices": [
+     "EGP 75"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmglfb9xy1s1601hn5kfubl0t_img_x300_6102a556a51eb5-37996082-78221987.jpg&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "kenda-dental-polishers-for-composite-7pcs",
+    "name": "KENDA Dental Polishers for Composite (7 pcs)",
+    "prices": [
+     "EGP 390"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmglf7f651s0h01hnhev50qe6_Kendaa.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "polishing-discs",
+    "name": "TOR VM Polishing Discs + Mandrel (40PCS) Made in China",
+    "prices": [
+     "EGP 170"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwl8u1v0mjl01hnfaac5l6v_300-325-340.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "composite-polishing-kit",
+    "name": "Composite Polishing Kit - 9 pcs (Made in China)",
+    "prices": [
+     "EGP 170"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwl71ia0mjj01hn7rpkfwte_821410.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   }
+  ]
+ },
+ "radiology": {
+  "title": "X-Ray & Developing",
+  "items": [
+   {
+    "slug": "italy-self-developing-dental-x-ray-films-liquid-monobath",
+    "name": "Italy Self Developing Dental X Ray Films Liquid Monobath",
+    "prices": [
+     "EGP 45"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmlo9e7io051801gnae0x8wnq_Lk-C58-Italy-Self-Developing-Dental-X-Ray-Films-Liquid-Monobath-Dentalfilm.avif&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "syringe-needle",
+    "name": "Side-Vented Needle",
+    "prices": [
+     "EGP 5"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgr5hyij03vy01kicxwi3ipo_IMG_1716.jpeg&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmgr5ibtj03vz01ki9u2o3m8c_IMG_1713.png&w=1920&q=75",
+    "sale": false
+   },
+   {
+    "slug": "mac-x-ray-films-liquid",
+    "name": "MAC X-Ray Films & Liquid",
+    "prices": [
+     "EGP 1,650"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfzkdmgc0ssc01hn5hzugjx9_Generated_Image_September_25__2025_-_6_22PM.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "x-ray-film-holder",
+    "name": "X Ray Film Holder",
+    "prices": [
+     "EGP 4"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwl4xsg0mj601hn47y7h6i4_Screenshot_2025-09-20_at_21-07-31_X_Ray_Film_Holder__E2_80_93_Dental_Student_Shop.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "plastic-syringe",
+    "name": "Plastic Syringe 3ml",
+    "prices": [
+     "EGP 2"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmfwkoud00mhr01hncyg0gtr5_Screenshot_2025-09-20_at_16-36-02_Plastic_Syringe__E2_80_93_Dental_Student_Shop.png&w=1920&q=75",
+    "img2": null,
+    "sale": false
+   },
+   {
+    "slug": "x-ray-film-yes-star",
+    "name": "Yes Star X-Ray Films & Liquid",
+    "prices": [
+     "EGP 20"
+    ],
+    "img": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmf8n6g265m1801ksgdkehu9u_EvXUle2sMT6tocKZQlB76ALixLiXquXynVfdPMdq.webp&w=1920&q=75",
+    "img2": "/_next/image?url=https%3A%2F%2Fassets.wuiltstore.com%2Fcmf8n6gx35m1901kshm501uri_fiqKI2uIIl8R907glb5dqtpwzarxABDZWSoOtBvl.webp&w=1920&q=75",
+    "sale": false
+   }
+  ]
+ },
+ "ultrasonic": {
+  "title": "Ultrasonic",
+  "items": []
+ },
+ "x-ray-machines": {
+  "title": "X-ray machines",
+  "items": []
+ }
+}

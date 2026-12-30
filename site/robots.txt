@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alesraa-dental.surge.sh/sitemap.xml
